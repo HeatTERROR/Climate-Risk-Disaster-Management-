@@ -1,0 +1,49 @@
+# Core Streamlit and web framework
+streamlit
+streamlit-folium
+streamlit-lottie
+
+# Data manipulation and analysis
+pandas
+numpy
+scipy
+
+# Machine Learning
+scikit-learn
+xgboost
+tensorflow
+prophet
+statsmodels
+
+# Geospatial analysis
+folium
+pydeck
+
+# Computer Vision
+opencv-python
+Pillow
+
+# Natural Language Processing
+nltk
+textblob
+
+# Visualization
+matplotlib
+seaborn
+plotly
+altair
+
+# API and web scraping
+requests
+beautifulsoup4
+
+# Report generation
+reportlab
+
+# Utilities
+python-dotenv
+lottie
+
+# Additional dependencies for advanced features
+folium-plugins
+datetime
