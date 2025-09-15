@@ -1,49 +1,44 @@
 # Core Streamlit and web framework
-streamlit
-streamlit-folium
-streamlit-lottie
+streamlit>=1.28.0
+streamlit-folium>=0.15.0
+streamlit-lottie>=0.0.5
 
 # Data manipulation and analysis
-pandas
-numpy
-scipy
+pandas>=2.0.0
+numpy>=1.24.0
+scipy>=1.10.0
 
 # Machine Learning
-scikit-learn
-xgboost
-tensorflow
-prophet
-statsmodels
+scikit-learn>=1.3.0
+xgboost>=2.0.0
+tensorflow>=2.15.0
+prophet>=1.1.0
+statsmodels>=0.14.0
 
 # Geospatial analysis
-folium
-pydeck
+folium>=0.15.0
+pydeck>=0.8.0
 
 # Computer Vision
-opencv-python
-Pillow
+opencv-python>=4.8.0
+Pillow>=10.0.0
 
 # Natural Language Processing
-nltk
-textblob
+nltk>=3.8.0
+textblob>=0.17.0
 
 # Visualization
-matplotlib
-seaborn
-plotly
-altair
+matplotlib>=3.7.0
+seaborn>=0.12.0
+plotly>=5.15.0
+altair>=5.0.0
 
 # API and web scraping
-requests
-beautifulsoup4
+requests>=2.31.0
+beautifulsoup4>=4.12.0
 
 # Report generation
-reportlab
+reportlab>=4.0.0
 
 # Utilities
-python-dotenv
-lottie
-
-# Additional dependencies for advanced features
-folium-plugins
-datetime
+python-dotenv>=1.0.0
